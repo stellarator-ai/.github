@@ -14,7 +14,6 @@
 
 <p align="center">
   <a href="https://stellarator-ai.org">stellarator-ai.org</a> ·
-  <a href="https://stlr.ai">stlr.ai</a> ·
   <a href="https://stellarator-ai.org/security">Seguridad</a>
 </p>
 
