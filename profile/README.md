@@ -8,7 +8,7 @@
 <h1 align="center">Stellarator</h1>
 
 <p align="center">
-  <strong>Distribución abierta para desarrollo de software con IA gobernado.</strong><br>
+  <strong>Distribución abierta para gobernar agentes de IA.</strong><br>
   Pensada para que bancos, gobierno e instituciones reguladas la adopten con tranquilidad.
 </p>
 
@@ -19,17 +19,26 @@
 
 ---
 
-Stellarator integra piezas open source maduras en una distribución coherente, versionada y auditable, al estilo de una distribución Linux. Permite usar asistentes y agentes de código con IA dentro del perímetro de la institución, con el modelo que cada equipo elija y con políticas que se aplican y se pueden demostrar.
+Stellarator integra piezas open source maduras en una distribución coherente, versionada y auditable, al estilo de una distribución Linux. Permite usar agentes de IA dentro del perímetro de la institución, con el modelo que cada equipo elija y con políticas que se aplican y se pueden demostrar.
 
 > **Estado:** etapa temprana de diseño. La arquitectura y el gobierno del proyecto se están definiendo en abierto. Todavía no hay versiones para producción.
 
-## Componentes
+## Un núcleo, dos distribuciones
+
+| Distribución | Qué gobierna |
+| --- | --- |
+| **Stellarator Dev** | Agentes de código: asistentes y agentes que ayudan a desarrollar software. |
+| **Stellarator Ops** | Agentes de negocio: los que actúan sobre objetos reales, como reasignar una orden, con permisos, aprobación y auditoría. |
+
+Ambas comparten el mismo núcleo: ruteo entre modelos, políticas, identidad y auditoría. Una institución puede instalar una o las dos. El trabajo parte por el núcleo y Stellarator Dev; Stellarator Ops viene después.
+
+## Componentes del núcleo y de Stellarator Dev
 
 | Componente | Rol |
 | --- | --- |
 | **Lagrange** | Balance y ruteo entre modelos: locales, en la nube o propios, bajo una sola interfaz y con control de costos y cuotas. |
 | **Faraday** | Perímetro y seguridad: identidad, políticas, filtrado de datos sensibles, auditoría y trazabilidad de cada interacción. |
-| **Exocortex** | Experiencia de desarrollo: agentes de código, extensiones de IDE y la CLI `stlr`, conectados a Lagrange y Faraday. |
+| **Exocortex** | Experiencia de desarrollo, propia de Stellarator Dev: agentes de código, extensiones de IDE y la CLI `stlr`, conectados a Lagrange y Faraday. |
 
 ## Principios
 
@@ -56,4 +65,4 @@ Stellarator integra piezas open source maduras en una distribución coherente, v
 
 ---
 
-<sub><strong>In English:</strong> Stellarator is an open, Linux-style distribution for governed AI-assisted software development, built so that banks, governments and regulated institutions can adopt it with confidence. Apache-2.0 · model-agnostic · signed releases with SBOM.</sub>
+<sub><strong>In English:</strong> Stellarator is an open, Linux-style distribution for governing AI agents, built so that banks, governments and regulated institutions can adopt it with confidence. Stellarator Dev governs coding agents and Stellarator Ops governs business agents, on a shared core. Apache-2.0 · model-agnostic · signed releases with SBOM.</sub>
