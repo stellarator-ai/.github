@@ -8,7 +8,7 @@
 <h1 align="center">Stellarator</h1>
 
 <p align="center">
-  <strong>Distribución abierta para gobernar agentes de IA.</strong><br>
+  <strong>Distribución abierta para desarrollo de software y operaciones con IA gobernada.</strong><br>
   Pensada para que bancos, gobierno e instituciones reguladas la adopten con tranquilidad.
 </p>
 
@@ -19,18 +19,16 @@
 
 ---
 
+- **Stellarator Dev** gobierna los agentes que escriben código.
+- **Stellarator Ops** gobierna los agentes que actúan en el negocio, a partir de una ontología que define qué objetos existen y qué acciones se permiten sobre ellos.
+
 Stellarator integra piezas open source maduras en una distribución coherente, versionada y auditable, al estilo de una distribución Linux. Permite usar agentes de IA dentro del perímetro de la institución, con el modelo que cada equipo elija y con políticas que se aplican y se pueden demostrar.
 
 > **Estado:** etapa temprana de diseño. La arquitectura y el gobierno del proyecto se están definiendo en abierto. Todavía no hay versiones para producción.
 
 ## Un núcleo, dos distribuciones
 
-| Distribución | Qué gobierna |
-| --- | --- |
-| **Stellarator Dev** | Agentes de código: asistentes y agentes que ayudan a desarrollar software. |
-| **Stellarator Ops** | Agentes de negocio: los que actúan sobre objetos reales, como reasignar una orden, con permisos, aprobación y auditoría. |
-
-Ambas comparten el mismo núcleo: ruteo entre modelos, políticas, identidad y auditoría. Una institución puede instalar una o las dos. El trabajo parte por el núcleo y Stellarator Dev; Stellarator Ops viene después.
+Stellarator Dev y Stellarator Ops comparten el mismo núcleo: ruteo entre modelos, políticas, identidad y auditoría. Una institución puede instalar una o las dos. El trabajo parte por el núcleo y Stellarator Dev; Stellarator Ops viene después.
 
 ## Componentes del núcleo y de Stellarator Dev
 
@@ -65,4 +63,4 @@ Ambas comparten el mismo núcleo: ruteo entre modelos, políticas, identidad y a
 
 ---
 
-<sub><strong>In English:</strong> Stellarator is an open, Linux-style distribution for governing AI agents, built so that banks, governments and regulated institutions can adopt it with confidence. Stellarator Dev governs coding agents and Stellarator Ops governs business agents, on a shared core. Apache-2.0 · model-agnostic · signed releases with SBOM.</sub>
+<sub><strong>In English:</strong> Stellarator is an open, Linux-style distribution for governed AI in software development and operations, built so that banks, governments and regulated institutions can adopt it with confidence. Stellarator Dev governs coding agents and Stellarator Ops governs business agents through an ontology of permitted objects and actions, on a shared core. Apache-2.0 · model-agnostic · signed releases with SBOM.</sub>
