@@ -38,7 +38,7 @@ Ambas comparten el mismo núcleo: ruteo entre modelos, políticas, identidad y a
 | --- | --- |
 | **Lagrange** | Balance y ruteo entre modelos: locales, en la nube o propios, bajo una sola interfaz y con control de costos y cuotas. |
 | **Faraday** | Perímetro y seguridad: identidad, políticas, filtrado de datos sensibles, auditoría y trazabilidad de cada interacción. |
-| **Exocortex** | Experiencia de desarrollo, propia de Stellarator Dev: agentes de código, extensiones de IDE y la CLI `stlr`, conectados a Lagrange y Faraday. |
+| **Exocortex** | Experiencia de desarrollo, propia de Stellarator Dev: agentes de código, extensiones de IDE y la CLI `s9r`, conectados a Lagrange y Faraday. |
 
 ## Principios
 
@@ -53,7 +53,7 @@ Ambas comparten el mismo núcleo: ruteo entre modelos, políticas, identidad y a
 | Repositorio | Contenido |
 | --- | --- |
 | [`stellarator`](https://github.com/stellarator-ai/stellarator) | Distribución: manifiestos de versión, documentación y releases. |
-| [`stlr`](https://github.com/stellarator-ai/stlr) | CLI para instalar, configurar y operar Stellarator. |
+| [`s9r`](https://github.com/stellarator-ai/s9r) | CLI para instalar, configurar y operar Stellarator. |
 | [`lagrange`](https://github.com/stellarator-ai/lagrange) · [`faraday`](https://github.com/stellarator-ai/faraday) · [`exocortex`](https://github.com/stellarator-ai/exocortex) | Un repositorio por componente. |
 | [`governance`](https://github.com/stellarator-ai/governance) | Gobierno del proyecto, proceso de releases y guía de contribución. |
 
